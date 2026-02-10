@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Agency Task Tracker</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <h1>🚀 Agency Task Tracker</h1>
+      </header>
+
+      <section class="input-section">
+        <form id="taskForm">
+          <input
+            type="text"
+            id="projectName"
+            placeholder="Nama Proyek"
+            required
+          />
+          <input
+            type="text"
+            id="clientName"
+            placeholder="Nama Klien"
+            required
+          />
+          <input type="date" id="deadline" required />
+          <select id="status">
+            <option value="Pending">Pending</option>
+            <option value="On Progress">On Progress</option>
+            <option value="Done">Done</option>
+          </select>
+          <button type="submit">Tambah Proyek</button>
+        </form>
+      </section>
+
+      <section class="list-section">
+        <h2>Daftar Proyek Berjalan</h2>
+        <table id="taskTable">
+          <thead>
+            <tr>
+              <th>Proyek</th>
+              <th>Klien</th>
+              <th>Deadline</th>
+              <th>Status</th>
+              <th>Aksi</th>
+            </tr>
+          </thead>
+          <tbody id="taskList"></tbody>
+        </table>
+      </section>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
